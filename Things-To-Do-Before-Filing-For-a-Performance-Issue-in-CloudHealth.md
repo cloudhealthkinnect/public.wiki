@@ -12,4 +12,9 @@
 
 [[https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf4.png]]
 
+* Go to the "Network" tab, and sort the calls according to "Time". Make sure the sort is ascending so that we see at the bottom the slowest operation in that particular frame.
+
+[[https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf5.png]]
+
+* Perform a full screenshot. When in doubt, include in the screenshot :)
 
