@@ -8,6 +8,6 @@
 
 * Make sure that the console is docked at the bottom to expose the most lines of code:
 
-[[https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf3.png]]
+[[https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf3.1.png]]
 
 
