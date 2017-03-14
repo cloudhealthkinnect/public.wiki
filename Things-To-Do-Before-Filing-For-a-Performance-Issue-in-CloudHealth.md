@@ -16,5 +16,5 @@
 
 [[https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf5.png]]
 
-* Perform a full screenshot. When in doubt, include in the screenshot :)
+* Perform a full screenshot. When in doubt, include it in the screenshot! 🥇 
 
