@@ -6,7 +6,7 @@
 
 asdfs
 
-<img src="https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf1.png"/>
+<img src="https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf2.png"/>
 
 
 1. Make sure that the console is docked at the bottom to expose the most lines of code:
