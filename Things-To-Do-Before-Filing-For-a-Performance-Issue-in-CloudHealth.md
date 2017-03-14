@@ -10,4 +10,6 @@
 
 [[https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf3.1.png]]
 
+[[https://s3-ap-southeast-2.amazonaws.com/cloudhealth-cdn/public-wiki/perf4.png]]
+
 
